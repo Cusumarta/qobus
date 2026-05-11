@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QOBUS - Generasi Qur'ani & Global</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-green: #064e3b;
+            --gold: #d4af37;
+        }
+        .bg-qobus { background-color: var(--primary-green); }
+        .text-gold { color: var(--gold); }
+        .border-gold { border-color: var(--gold); }
+    </style>
+</head>
+<body class="bg-slate-50 font-sans">
+
+    <nav class="bg-qobus text-white p-4 sticky top-0 z-50 shadow-lg">
+        <div class="container mx-auto flex justify-between items-center">
+            <div class="flex items-center gap-2">
+                <div class="bg-white p-1 rounded">
+                    <img src="https://via.placeholder.com/40x40?text=LIT" alt="Logo LIT">
+                </div>
+                <span class="font-bold text-xl tracking-wider text-gold">QOBUS</span>
+            </div>
+            <div class="hidden md:flex gap-6">
+                <a href="#home" class="hover:text-gold">Home</a>
+                <a href="#program" class="hover:text-gold">Program</a>
+                <a href="#biaya" class="hover:text-gold">Biaya</a>
+                <a href="https://wa.me/628111115147" class="bg-gold text-qobus px-4 py-1 rounded-full font-bold">Daftar</a>
+            </div>
+        </div>
+    </nav>
+
+    <header id="home" class="relative bg-qobus text-white py-20 px-6 overflow-hidden">
+        <div class="container mx-auto flex flex-col md:flex-row items-center relative z-10">
+            <div class="md:w-1/2 mb-10 md:mb-0">
+                <h2 class="text-gold font-bold mb-2 uppercase tracking-widest">LIT Language & IT</h2>
+                <h1 class="text-4xl md:text-6xl font-bold mb-6 leading-tight">Membentuk Generasi <span class="text-gold">Qur'ani</span> & Siap Masa Depan Global</h1>
+                <p class="text-lg mb-8 opacity-90">Program belajar Islami modern yang memadukan Qur'an, Bahasa Inggris, Komputer, Matematika, dan Olahraga.</p>
+                <div class="flex gap-4">
+                    <a href="#biaya" class="bg-gold text-qobus px-8 py-3 rounded-lg font-bold hover:scale-105 transition shadow-lg">Pilih Paket</a>
+                    <a href="#program" class="border border-gold text-gold px-8 py-3 rounded-lg font-bold hover:bg-gold hover:text-qobus transition">Pelajari Program</a>
+                </div>
+            </div>
+            <div class="md:w-1/2 flex justify-center">
+                <div class="relative">
+                    <div class="absolute -inset-4 border-2 border-gold rounded-xl rotate-3"></div>
+                    <img src="https://via.placeholder.com/500x350?text=Foto+Anak+Belajar+Qobus" alt="Anak Belajar" class="rounded-xl shadow-2xl relative z-10">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="program" class="py-20 container mx-auto px-6">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl font-bold text-qobus mb-4">5 Pilar Program Utama</h2>
+            <div class="w-24 h-1 bg-gold mx-auto"></div>
+        </div>
+        <div class="grid grid-cols-2 md:grid-cols-5 gap-4">
+            <div class="bg-white p-6 rounded-xl shadow-md text-center border-b-4 border-gold">
+                <i class="fa-solid fa-book-quran text-3xl text-qobus mb-4"></i>
+                <h3 class="font-bold">QUR'AN</h3>
+                <p class="text-xs mt-2 text-gray-500">Tahsin, Tilawah, Hafalan</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-md text-center border-b-4 border-gold">
+                <i class="fa-solid fa-comments text-3xl text-qobus mb-4"></i>
+                <h3 class="font-bold">ENGLISH</h3>
+                <p class="text-xs mt-2 text-gray-500">Komunikasi Aktif</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-md text-center border-b-4 border-gold">
+                <i class="fa-solid fa-laptop-code text-3xl text-qobus mb-4"></i>
+                <h3 class="font-bold">KOMPUTER</h3>
+                <p class="text-xs mt-2 text-gray-500">Dasar & Office</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-md text-center border-b-4 border-gold">
+                <i class="fa-solid fa-calculator text-3xl text-qobus mb-4"></i>
+                <h3 class="font-bold">MATEMATIKA</h3>
+                <p class="text-xs mt-2 text-gray-500">Logika & Masalah</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-md text-center border-b-4 border-gold">
+                <i class="fa-solid fa-person-running text-3xl text-qobus mb-4"></i>
+                <h3 class="font-bold">OLAHRAGA</h3>
+                <p class="text-xs mt-2 text-gray-500">Kebugaran & Karakter</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="biaya" class="bg-slate-100 py-20 px-6">
+        <div class="container mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-qobus mb-4">Pilihan Paket Investasi Pendidikan</h2>
+                <p class="text-gray-600 italic">"Investasi terbaik untuk Akhlak dan Masa Depan Anak"</p>
+            </div>
+            <div class="grid md:grid-cols-4 gap-6">
+                
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden flex flex-col border border-gray-200">
+                    <div class="p-6 bg-gray-50 border-b">
+                        <h3 class="font-bold text-xl">Paket BASIC</h3>
+                        <p class="text-qobus font-bold text-2xl mt-2">Rp 350.000<span class="text-sm text-gray-400">/bln</span></p>
+                    </div>
+                    <div class="p-6 flex-grow">
+                        <ul class="space-y-3 text-sm">
+                            <li><i class="fa-solid fa-check text-green-600 mr-2"></i> Qur'an</li>
+                            <li><i class="fa-solid fa-check text-green-600 mr-2"></i> English</li>
+                            <li><i class="fa-solid fa-check text-green-600 mr-2"></i> Evaluasi Bulanan</li>
+                        </ul>
+                    </div>
+                    <button class="m-6 border border-qobus text-qobus py-2 rounded-lg font-bold hover:bg-qobus hover:text-white transition">Pilih Paket</button>
+                </div>
+
+                <div class="bg-white rounded-2xl shadow-2xl overflow-hidden flex flex-col border-2 border-gold relative scale-105">
+                    <div class="absolute top-0 right-0 bg-gold text-qobus text-[10px] font-bold px-3 py-1 uppercase">Populer</div>
+                    <div class="p-6 bg-qobus text-white">
+                        <h3 class="font-bold text-xl">Paket SMART</h3>
+                        <p class="text-gold font-bold text-2xl mt-2">Rp 550.000<span class="text-sm opacity-70">/bln</span></p>
+                    </div>
+                    <div class="p-6 flex-grow">
+                        <ul class="space-y-3 text-sm">
+                            <li><i class="fa-solid fa-check text-green-600 mr-2"></i> Qur'an + English</li>
+                            <li class="font-bold"><i class="fa-solid fa-check text-green-600 mr-2"></i> Komputer (IT)</li>
+                            <li><i class="fa-solid fa-check text-green-600 mr-2"></i> Evaluasi Bulanan</li>
+                        </ul>
+                    </div>
+                    <button class="m-6 bg-qobus text-white py-2 rounded-lg font-bold hover:bg-green-900 transition">Daftar Sekarang</button>
+                </div>
+
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden flex flex-col border border-gray-200">
+                    <div class="p-6 bg-gray-50 border-b">
+                        <h3 class="font-bold text-xl">Paket EXCELLENT</h3>
+                        <p class="text-qobus font-bold text-2xl mt-2">Rp 750.000<span class="text-sm text-gray-400">/bln</span></p>
+                    </div>
+                    <div class="p-6 flex-grow">
+                        <ul class="space-y-3 text-sm">
+                            <li><i class="fa-solid fa-check text-green-600 mr-2"></i> Qur'an + English + IT</li>
+                            <li class="font-bold"><i class="fa-solid fa-check text-green-600 mr-2"></i> Matematika Logika</li>
+                            <li><i class="fa-solid fa-check text-green-600 mr-2"></i> Evaluasi Bulanan</li>
+                        </ul>
+                    </div>
+                    <button class="m-6 border border-qobus text-qobus py-2 rounded-lg font-bold hover:bg-qobus hover:text-white transition">Pilih Paket</button>
+                </div>
+
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden flex flex-col border border-gray-200">
+                    <div class="p-6 bg-gray-50 border-b">
+                        <h3 class="font-bold text-xl">Paket LENGKAP</h3>
+                        <p class="text-qobus font-bold text-2xl mt-2">Rp 950.000<span class="text-sm text-gray-400">/bln</span></p>
+                    </div>
+                    <div class="p-6 flex-grow">
+                        <ul class="space-y-3 text-sm">
+                            <li><i class="fa-solid fa-star text-gold mr-2"></i> Semua Pilar QOBUS</li>
+                            <li><i class="fa-solid fa-check text-green-600 mr-2"></i> Olahraga & Karakter</li>
+                            <li><i class="fa-solid fa-check text-green-600 mr-2"></i> Full Facilities</li>
+                        </ul>
+                    </div>
+                    <button class="m-6 border border-qobus text-qobus py-2 rounded-lg font-bold hover:bg-qobus hover:text-white transition">Pilih Paket</button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-qobus text-white pt-16 pb-8 px-6">
+        <div class="container mx-auto grid md:grid-cols-3 gap-12 border-b border-white/10 pb-12">
+            <div>
+                <h3 class="text-gold font-bold text-xl mb-6">LKP LIT - QOBUS</h3>
+                <p class="opacity-70 text-sm leading-relaxed">Pusat pelatihan bahasa dan IT terpadu di Karawang. Berfokus pada pembentukan karakter anak yang cerdas dan berakhlakul karimah.</p>
+            </div>
+            <div>
+                <h3 class="text-gold font-bold text-xl mb-6">Lokasi Kami</h3>
+                <p class="text-sm opacity-70">Purikosambi Ruko No. 02<br>Desa Duren, Kec. Klari, Karawang</p>
+                <p class="mt-4 text-sm"><i class="fa-brands fa-whatsapp text-gold mr-2"></i> 0811-111-5147</p>
+            </div>
+            <div>
+                <h3 class="text-gold font-bold text-xl mb-6">Social Media</h3>
+                <div class="flex gap-4">
+                    <a href="#" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-gold transition"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-gold transition"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-gold transition"><i class="fa-solid fa-globe"></i></a>
+                </div>
+            </div>
+        </div>
+        <p class="text-center mt-8 text-xs opacity-50">&copy; 2026 QOBUS Karawang. All Rights Reserved.</p>
+    </footer>
+
+    <a href="https://wa.me/628111115147" class="fixed bottom-6 right-6 bg-green-500 text-white w-14 h-14 rounded-full flex items-center justify-center shadow-2xl hover:scale-110 transition z-[100]">
+        <i class="fa-brands fa-whatsapp text-3xl"></i>
+    </a>
+
+</body>
+</html>
